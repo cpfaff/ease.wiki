@@ -20,11 +20,19 @@ annotation schema from existing metadata like EML and ABCD. (See
 
 #### Use case
 
+One major usu case for the schema is the multi dimensional classification of
+search objects and the use of the information in a facetted search approach.
+The ideas for the use case go well hand in hand with the interface design
+descriptions below. Thus see the images provided there for a detailed scenario.
+
 #### Interface Ideas
 
-##### Tagging interface
+The interface we have in mind should be well designed and bring together
+appealing visual elements and a well thought through workflow with the benefit
+of providing useful information for a search object classification and thus for
+an improved search.
 
-Pictures of mockups will follow here.
+##### Tagging interface
 
 ##### Search interface
 

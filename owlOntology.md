@@ -4,6 +4,20 @@ The owl ontology in the repository is based on the ontology design pattern of
 the extensible observation ontology. The design pattern has been developed to
 serve as a backbone describing ecological data along distinct observations.
 
+<!-- This comes from the readme of the repository and needs to be merged in. -->
+
+<!-- The CAS ontology is an OWL ontology that follows the design pattern of the -->
+<!-- Extensible Observation Ontology (OBOE). It extends OBOE with concepts suitable -->
+<!-- to describe observations in the ecological context. The concepts that are added -->
+<!-- to OBOE are structured hierarchically and do not add any further ontological -->
+<!-- modelling. Many of the concepts in the ontology contain links to existing -->
+<!-- ontologies of interest modelling concepts in more detail. This link thus is -->
+<!-- providing additional information on the concepts. For a use case of the -->
+<!-- ontology see the wiki (WIKILINK). -->
+
+<!-- [issues](https://github.com/cpfaff/cas/issues) -->
+
+
 #### Usecase
 
 Requirements:
